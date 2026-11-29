@@ -278,7 +278,10 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
           const serverUpdatedAt = data.updatedAt
             ? new Date(data.updatedAt).getTime()
             : 0;
-          if (localUpdatedAt > serverUpdatedAt) {
+          // Tolerate small clock skew between the localStorage timestamp and
+          // the server file (a single save can differ by a few ms); local
+          // data only wins when it is meaningfully newer.
+          if (localUpdatedAt - serverUpdatedAt > 5000) {
             return;
           }
 
