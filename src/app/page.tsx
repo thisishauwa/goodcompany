@@ -11,6 +11,7 @@ import { BookCover } from "@/components/books/BookCover";
 import { RatingBadge, SpiceBadge } from "@/components/books/BookBadges";
 import { InteractiveBookshelf } from "@/components/books/InteractiveBookshelf";
 import { ReadingGuideCard } from "@/components/books/ReadingGuideCard";
+import { parseDateOnly } from "@/lib/utils/dates";
 import { StarFlair } from "@/components/ui/Illustrations";
 import { Calendar, Book1 } from "iconsax-react";
 
@@ -88,7 +89,7 @@ export default function HomePage() {
                       <div className="text-left pb-[1.2cqi] border-b border-[#5B2302]/12 shrink-0">
                         <span className="font-script text-[6.2cqi] text-[#5B2302] font-bold leading-none block">
                           {currentBook.reading_start_date
-                            ? new Date(
+                            ? parseDateOnly(
                                 currentBook.reading_start_date,
                               ).toLocaleDateString("en-US", { month: "long" }) +
                               " Selection"

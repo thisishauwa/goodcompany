@@ -6,6 +6,7 @@ import { Book } from "@/types";
 import { BookCover } from "./BookCover";
 import { RatingBadge, SpiceBadge } from "./BookBadges";
 import { ArrowLeft2, ArrowRight2, Calendar, Book1 } from "iconsax-react";
+import { parseDateOnly } from "@/lib/utils/dates";
 import { X } from "lucide-react";
 
 interface InteractiveBookshelfProps {
@@ -167,7 +168,7 @@ export function InteractiveBookshelf({
                     {isCurrent ? (
                       <span className="inline-block px-2.5 py-0.5 rounded-full bg-[#FFA5D5] text-[#5B2302] text-[9px] font-extrabold uppercase tracking-wide border border-[#5B2302]/20 font-body whitespace-nowrap">
                         {book.reading_start_date
-                          ? new Date(
+                          ? parseDateOnly(
                               book.reading_start_date,
                             ).toLocaleDateString("en-US", { month: "long" }) +
                             " Selection"

@@ -28,6 +28,11 @@ import {
 } from "iconsax-react";
 import { X } from "lucide-react";
 
+const firstOfCurrentMonth = () => {
+  const d = new Date();
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-01`;
+};
+
 export default function AdminPage() {
   const { books, addBook, updateBook, deleteBook, setCurrentBook, addToast } =
     useApp();
@@ -73,7 +78,7 @@ export default function AdminPage() {
     cover_color: "#5B2302",
     rating: undefined as number | undefined,
     spice_level: 3 as number,
-    reading_start_date: "2026-10-01",
+    reading_start_date: firstOfCurrentMonth(),
     reading_end_date: "",
     discussion_date: "",
     meeting_format: "Abuja & Online",
@@ -276,7 +281,7 @@ export default function AdminPage() {
       cover_color: "#5B2302",
       rating: undefined,
       spice_level: 3,
-      reading_start_date: "2026-10-01",
+      reading_start_date: firstOfCurrentMonth(),
       reading_end_date: "",
       discussion_date: "",
       meeting_format: "Abuja & Online",
