@@ -1,6 +1,31 @@
 {
-  "currentBookId": "book-4phazpx",
+  "currentBookId": "book-exvows1",
   "books": [
+    {
+      "title": "The Ex Vows",
+      "author": "Jessica Joyce",
+      "genre": "Contemporary Romance",
+      "description": "Georgia Woodward has a list for everything, including how to behave around her ex, Eli Mora. Five years after their breakup they still share a best friend, and the rules keep things civil.\n\nThen Adam gets engaged, Georgia and Eli are named best woman and best man, and the wedding venue burns down days before the ceremony. Adam needs a miracle, and he wants the two of them to pull it off together.\n\nSo it's off to Napa Valley for cake tastings, DJ auditions and one disaster after another. The closer they get to the big day, the harder it is for Georgia to remember why she made those rules.",
+      "curator_note": "Could you plan your best friend's wedding with the person who broke your heart? I cannot wait to hear where everyone stands on second chances!",
+      "cover_url": "https://covers.openlibrary.org/b/id/15768443-L.jpg",
+      "cover_color": "#5B2302",
+      "rating": 4.2,
+      "spice_level": 4,
+      "reading_start_date": "2027-01-01",
+      "reading_end_date": "2027-01-31",
+      "discussion_date": "2027-01-31T15:00:00Z",
+      "meeting_format": "Online",
+      "has_content_notes": true,
+      "content_notes": "Anxiety and panic attacks, parental abandonment, divorce, grief, pregnancy, strong language, and explicit sexual content.",
+      "has_scene_skip": true,
+      "scene_skip_guide": "Chapters 17 and 21, based on reader reviews. We are still confirming the full list, so there may be other explicit scenes.",
+      "reading_guide": "Week 1: Prologue\u2013Chapter 8: Meet Georgia, Eli & the Rules Keeping Them Apart.\nWeek 2: Chapters 9\u201317: Settle Into Napa & the Chaos of Saving a Wedding.\nWeek 3: Chapters 18\u201326: Look at What Went Unsaid & What It Takes to Trust Someone Again.\nWeek 4: Chapters 27\u201335 + Epilogue: Get to the Wedding & Decide If Second Chances Are Worth It.",
+      "status": "currently_reading",
+      "is_current": true,
+      "sort_order": 2,
+      "id": "book-exvows1",
+      "created_at": "2026-12-29T14:10:23.000Z"
+    },
     {
       "title": "First Time Caller",
       "author": "B.K. Borison",
@@ -20,8 +45,8 @@
       "has_scene_skip": false,
       "scene_skip_guide": "",
       "reading_guide": "Week 1: Chapters 1\u20138: Meet Lucie, Aiden & Their Unlikely Matchmaker.\nWeek 2: Chapters 9-16: Follow Lucie's Aventures in Dating.\nWeek 3: Chapters 17\u201324: Explore the Difference Between Believing in Love & Allowing Yourself Experience It\nWeek 4: Chapters 25\u2013End: Bring the Story Home",
-      "status": "currently_reading",
-      "is_current": true,
+      "status": "completed",
+      "is_current": false,
       "sort_order": 2,
       "id": "book-4phazpx",
       "created_at": "2026-11-29T20:22:54.157Z"
@@ -52,5 +77,5 @@
       "created_at": "2026-10-14T17:59:43.687Z"
     }
   ],
-  "updatedAt": "2026-11-29T20:41:43.572736Z"
+  "updatedAt": "2026-12-29T14:10:23.000Z"
 }
